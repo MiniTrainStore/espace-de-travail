@@ -5,7 +5,7 @@
 
 ## Context
 
-Mini Train Store is a French shop. Many of its customers are older model railway enthusiasts. Readability and plain wording matter more than visual effects.
+Mini Train Store is a French shop. Its content must be easy to read for every customer: readability and plain wording matter more than visual effects.
 
 ## Decision
 
@@ -18,7 +18,7 @@ Write all content for the user (shop, cards, extension interface) in French, wit
 ## Consequences
 
 - Technical documentation can be in French or English, following each repository.
-- The shop later adds translations. French stays the language in which content is written first. See `docs/conception/14-traduction.md` in the private [boutique](https://github.com/MiniTrainStore/boutique) repository.
+- The shop also shows its content in other languages. French stays the language in which content is written first.
 
 ## References
 
