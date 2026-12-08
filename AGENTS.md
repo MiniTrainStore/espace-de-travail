@@ -5,6 +5,10 @@ gathers the repositories of the [MiniTrainStore](https://github.com/MiniTrainSto
 as Git submodules and contains no code of its own. Each submodule is built, tested and released on
 its own and has its own `AGENTS.md`: follow that file when working inside a submodule.
 
+Decisions that span several repositories are recorded in
+[`docs/decisions/`](docs/decisions/README.md). Each submodule records its own decisions in its
+`docs/decisions/` folder.
+
 ## Layout
 
 | Submodule | Repository | Owns |
